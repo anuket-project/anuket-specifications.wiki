@@ -5,7 +5,7 @@ A mature version of the Reference Model should go out to People who are coming t
 ## Expected Contributions for Paris 
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
-|------------------------------------------------|-----|-------|------|------|--------|------|----------|------------|
+|-------------------------------------------------|-----|-------|------|------|--------|------|----------|------------|
 | **Chapter 01** - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  | Planned |
 | **Chapter 01** - |  |  |  |  |  |  |  |  |
 | **Chapter 02** - |  |  |  |  |  |  |  |  |
@@ -16,7 +16,14 @@ A mature version of the Reference Model should go out to People who are coming t
 | **Chapter 07** - |  |  |  |  |  |  |  |  |
 | **Chapter 08** - |  |  |  |  |  |  |  | Not Needed |
 | **Chapter 09** - |  |  |  |  |  |  |  | Not Needed |
-| **Chapter 10** - |  |  |  |  |  |  |  |  |
-| **Oaverall Cleanup** |  |  |  |  |  |RABI|  |Planned|
+| **Chapter 10** - To facilitate Paris Discussion |  |  |  | RABI |  |  |  | Planned |
+| **Oaverall Cleanup** |  |  |  |  |  | RABI |  | Planned |
 
 # Straw-man Reference Architecture
+
+| Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
+|---------------------------------------|-----|-------|------|------|--------|------|----------|---------|
+| **Session 1** - 2 Hours |  | TEAM |  |  |  |  |  | Planned |
+| **Session 2** - 2 Hours |  |  | TEAM |  |  |  |  | Planned |
+| **Session 3** - 2 Hours |  |  |  | TEAM |  |  |  | Planned |
+| **Cleanup** - Incorporating into Wiki |  |  |  |  | RABI |  |  | Planned |

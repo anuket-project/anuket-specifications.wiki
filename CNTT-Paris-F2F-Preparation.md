@@ -1,12 +1,12 @@
 # Reference Model
 
-A mature version of the Reference Model should go out to People who are coming to Paris on or before 16th July 2019. (an Email with a link to this repository will be sent to them by LFN). 
+A mature version of the Reference Model should go out to People who are coming to Paris on/or before 16th July 2019. (an Email with a link to this repository will be sent to them by LFN on that day). 
 
 ## Expected Contributions before Paris 
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
 |-------------------------------------------------|-----|-------|------|------|--------|------|----------|------------|
-| **Chapter 01** - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  | Planned |
+| **Chapter 01** - Scope: Diff between RM, RA, RI |  |  | RABI |  |  |  |  | Planned |
 | **Chapter 01** - |  |  |  |  |  |  |  |  |
 | **Chapter 02** - |  |  |  |  |  |  |  |  |
 | **Chapter 03** - |  |  |  |  |  |  |  |  |

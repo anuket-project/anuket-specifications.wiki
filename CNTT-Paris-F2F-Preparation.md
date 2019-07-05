@@ -6,17 +6,17 @@ A mature version of the Reference Model should go out to People who are coming t
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
 |-------------------------------------------|-----|-------|------|------|--------|------|----------|--------|
-| Chapter 1 - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  |  |
-| Chapter 1 |  |  |  |  |  |  |  |  |
-| Chapter 2 |  |  |  |  |  |  |  |  |
-| Chapter 3 |  |  |  |  |  |  |  |  |
-| Chapter 4 |  |  |  |  |  |  |  |  |
-| Chapter 5 |  |  |  |  |  |  |  |  |
-| Chapter 6 |  |  |  |  |  |  |  |  |
-| Chapter 7 |  |  |  |  |  |  |  |  |
-| Chapter 8 |  |  |  |  |  |  |  |  |
-| Chapter 9 |  |  |  |  |  |  |  |  |
-| Chapter 10 |  |  |  |  |  |  |  |  |
-| Oaverall Cleanup |  |  |  |  |  |  |  |  |
+| **Chapter 01** - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  |  |
+| **Chapter 01** -  |  |  |  |  |  |  |  |  |
+| **Chapter 02** -  |  |  |  |  |  |  |  |  |
+| **Chapter 03** -  |  |  |  |  |  |  |  |  |
+| **Chapter 04** -  |  |  |  |  |  |  |  |  |
+| **Chapter 05** -  |  |  |  |  |  |  |  |  |
+| **Chapter 06** -  |  |  |  |  |  |  |  |  |
+| **Chapter 07** -  |  |  |  |  |  |  |  |  |
+| **Chapter 08** -  |  |  |  |  |  |  |  |  |
+| **Chapter 09** -  |  |  |  |  |  |  |  |  |
+| **Chapter 10** -  |  |  |  |  |  |  |  |  |
+| **Oaverall Cleanup** |  |  |  |  |  |  |  |  |
 
 # Reference Architecture

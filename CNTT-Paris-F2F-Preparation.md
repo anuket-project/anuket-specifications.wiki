@@ -5,18 +5,18 @@ A mature version of the Reference Model should go out to People who are coming t
 ## Expected Contributions for Paris 
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
-|-------------------------------------------|-----|-------|------|------|--------|------|----------|--------|
-| **Chapter 01** - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  |  |
-| **Chapter 01** -  |  |  |  |  |  |  |  |  |
-| **Chapter 02** -  |  |  |  |  |  |  |  |  |
-| **Chapter 03** -  |  |  |  |  |  |  |  |  |
-| **Chapter 04** -  |  |  |  |  |  |  |  |  |
-| **Chapter 05** -  |  |  |  |  |  |  |  |  |
-| **Chapter 06** -  |  |  |  |  |  |  |  |  |
-| **Chapter 07** -  |  |  |  |  |  |  |  |  |
-| **Chapter 08** -  |  |  |  |  |  |  |  |  |
-| **Chapter 09** -  |  |  |  |  |  |  |  |  |
-| **Chapter 10** -  |  |  |  |  |  |  |  |  |
+|------------------------------------------------|-----|-------|------|------|--------|------|----------|------------|
+| **Chapter 01** - Scope Diff between RM, RA, RI |  |  | RABI |  |  |  |  | Planned |
+| **Chapter 01** - |  |  |  |  |  |  |  |  |
+| **Chapter 02** - |  |  |  |  |  |  |  |  |
+| **Chapter 03** - |  |  |  |  |  |  |  |  |
+| **Chapter 04** - |  |  |  |  |  |  |  |  |
+| **Chapter 05** - |  |  |  |  |  |  |  |  |
+| **Chapter 06** - |  |  |  |  |  |  |  |  |
+| **Chapter 07** - |  |  |  |  |  |  |  |  |
+| **Chapter 08** - |  |  |  |  |  |  |  | Not Needed |
+| **Chapter 09** - |  |  |  |  |  |  |  | Not Needed |
+| **Chapter 10** - |  |  |  |  |  |  |  |  |
 | **Oaverall Cleanup** |  |  |  |  |  |  |  |  |
 
 # Straw-man Reference Architecture

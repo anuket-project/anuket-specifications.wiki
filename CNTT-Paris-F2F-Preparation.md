@@ -17,6 +17,6 @@ A mature version of the Reference Model should go out to People who are coming t
 | **Chapter 08** - |  |  |  |  |  |  |  | Not Needed |
 | **Chapter 09** - |  |  |  |  |  |  |  | Not Needed |
 | **Chapter 10** - |  |  |  |  |  |  |  |  |
-| **Oaverall Cleanup** |  |  |  |  |  |  |  |  |
+| **Oaverall Cleanup** |  |  |  |  |  |RABI|  |Planned|
 
 # Straw-man Reference Architecture

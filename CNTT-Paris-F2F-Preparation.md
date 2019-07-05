@@ -1,6 +1,6 @@
 # Reference Model
 
-A mature version of the Reference Model should go out to People who are coming to Paris on/or before 16th July 2019. (an Email with a link to this repository will be sent to them by LFN on that day). 
+A mature version of the Reference Model should go out to People who are coming to Paris on/or before **__16th July 2019__**. (an Email with a link to this repository will be sent to them by LFN on that day). 
 
 ## Expected Contributions before Paris 
 

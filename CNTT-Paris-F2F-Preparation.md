@@ -2,7 +2,7 @@
 
 A mature version of the Reference Model should go out to People who are coming to Paris on or before 16th July 2019. (an Email with a link to this repository will be sent to them by LFN). 
 
-## Expected Contributions for Paris 
+## Expected Contributions before Paris 
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
 |-------------------------------------------------|-----|-------|------|------|--------|------|----------|------------|
@@ -20,6 +20,8 @@ A mature version of the Reference Model should go out to People who are coming t
 | **Oaverall Cleanup** |  |  |  |  |  | RABI |  | Planned |
 
 # Straw-man Reference Architecture
+
+## Expected Contributions before Paris 
 
 | Contribution | 8th | (9th) | 10th | 11th | (12th) | 15th | ((16th)) | Status |
 |---------------------------------------|-----|-------|------|------|--------|------|----------|---------|

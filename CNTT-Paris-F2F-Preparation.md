@@ -26,4 +26,4 @@ A mature version of the Reference Model should go out to People who are coming t
 | **Session 1** - 2 Hours |  | TEAM |  |  |  |  |  | Planned |
 | **Session 2** - 2 Hours |  |  | TEAM |  |  |  |  | Planned |
 | **Session 3** - 2 Hours |  |  |  | TEAM |  |  |  | Planned |
-| **Cleanup** - Incorporating into Wiki |  |  |  |  | RABI |  |  | Planned |
+| **Cleanup** - Incorporating into Github|  |  |  |  | RABI |  |  | Planned |

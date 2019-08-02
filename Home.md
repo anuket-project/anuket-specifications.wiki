@@ -14,6 +14,6 @@ _**Content:**_
   * [Meeting Minutes](Meeting-Minutes)
   * [Upcoming Events](Upcoming-Events)
   * [Past Events](Past-Events)
-* [Contact Us](#)
+* [**Contact Us**](#)
   * [Technical Leads](Tech-Leads)
   * [Governance](Governance)

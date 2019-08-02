@@ -4,6 +4,7 @@ _**Content:**_
 * [**Home**](./)
   * [Read the Docs (HTML)](https://cntt-n.github.io/CNTT/)
 * [**Contribute**](#)
+  * [Mailing Lists](./Mailing-Lists)
   * [Contribution Guidelines](./Contribution-Guidelines)
   * [Approval Process](./Approval-Process)
 * [**Term of Reference**](#)

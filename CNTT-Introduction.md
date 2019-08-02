@@ -1,1 +1,1 @@
-CNTT Introdcution
+[CNTT Introduction](https://github.com/cntt-n/CNTT/blob/master/artefacts/CNTT_intro.pdf)

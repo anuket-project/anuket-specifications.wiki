@@ -1,5 +1,5 @@
 ## Contribute
 
 **Content:**
-* [Contribution Guidelines](.)
+* [Contribution Guidelines](./contribution_guidelines)
 * [Approval Process](./approval_process)

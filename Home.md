@@ -1,4 +1,6 @@
 Welcome to the CNTT wiki!
 
 _**Content:**_
-* [Contribute](./contribute)
+* [**Home**](./)
+* [**Contribute**](./contribute)
+  * [Contribution Guidelines](./contribution_guidelines)

@@ -1,4 +1,4 @@
-# Welcome to the CNTT wiki!
+# Welcome to CNTT wiki!
 
 _**Content:**_
 * [**Home**](./)

@@ -1,3 +1,3 @@
-* [**Home**](https://github.com/cntt-n/CNTT/wiki)
+* [**Home**](./)
 * [**Contribute**](./Contribute)
   * [Contribution Guidelines](./contribute)

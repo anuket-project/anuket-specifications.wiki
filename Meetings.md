@@ -5,20 +5,20 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | TBA. | |
-| Chapter 1 - Introduction | TBA. | |
-| Chapter 2 - VNF requirements and analysis | TBA.| |
-| Chapter 3 - Modelling | TBA. | |
-| Chapter 4 - Infrastructure Abstraction | TBA | |
-| Chapter 5 - Featureset and Requirements from Infrastructure | TBA | |
-| Chapter 6 - External Interfaces | TBA | |
-| Chapter 7 - Security Guidelines | TBA | |
-| Chapter 8 - Compliance and Verification | TBA | |
-| Chapter 9 - Life Cycle Management | TBA | |
-| Chapter 10 - GAPS | TBA | |
+| Master Meeting | TBC. | |
+| Chapter 1 - Introduction | TBC. | |
+| Chapter 2 - VNF requirements and analysis | TBC.| |
+| Chapter 3 - Modelling | TBC. | |
+| Chapter 4 - Infrastructure Abstraction | TBC | |
+| Chapter 5 - Featureset and Requirements from Infrastructure | TBC | |
+| Chapter 6 - External Interfaces | TBC | |
+| Chapter 7 - Security Guidelines | TBC | |
+| Chapter 8 - Compliance and Verification | TBC | |
+| Chapter 9 - Life Cycle Management | TBC | |
+| Chapter 10 - GAPS | TBC | |
 
 ### Reference Architecture
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | TBA. | |
+| Master Meeting | TBC. | |

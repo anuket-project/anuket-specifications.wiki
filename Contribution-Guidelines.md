@@ -1,7 +1,7 @@
 <a name="contribution_guidelines"></a>
 ## Contribution Guidelines
 
-**Any contribution content should align with CNTT [principles](https://github.com/cntt-n/CNTT/doc/ref_model/chapters/chapter01.md#1.4) and [Terminologies](https://github.com/cntt-n/CNTT/doc/ref_model/chapters/chapter01.md#1.3).**
+**Any contribution content should align with CNTT [principles](https://github.com/cntt-n/CNTT/tree/master/doc/ref_model/chapters/chapter01.md#1.4) and [Terminologies](https://github.com/cntt-n/CNTT/tree/master/doc/ref_model/chapters/chapter01.md#1.3).**
 
 if you would like to contribute to CNTT work, please follow these steps:
 

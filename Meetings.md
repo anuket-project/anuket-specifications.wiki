@@ -19,4 +19,6 @@
 
 ### Reference Architecture
 
-will be posted here soon.
+| Meeting Topic | Meeting Details | Minutes |
+|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
+| Master Meeting | TBA. | |

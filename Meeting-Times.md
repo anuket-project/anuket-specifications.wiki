@@ -5,7 +5,7 @@
 
 | Chapter | Meeting Time |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| Master Meeting | TBA. |
+| **Master Meeting** | TBA. |
 | Chapter 1 - Introduction | TBA. |
 | Chapter 2 - VNF requirements and analysis | TBA.|
 | Chapter 3 - Modelling | TBA. |

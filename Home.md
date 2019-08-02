@@ -2,7 +2,7 @@
 
 _**Content:**_
 * [**Home**](./)
-  * [CNTT Introdcution](CNTT-Introduction)
+  * [CNTT Introdcution](https://github.com/cntt-n/CNTT/blob/master/artefacts/CNTT_intro.pdf)
   * [Read the Docs (HTML)](https://cntt-n.github.io/CNTT/)
 * [**Contribute**](#)
   * [Mailing Lists](./Mailing-Lists)

@@ -1,4 +1,4 @@
 * [**Home**](./)
 * [**Contribute**](./Contribute)
-  * [Contribution Guidelines](./contribute)
+  * [Contribution Guidelines](./contribution_guidelines)
   * [Approval Process](./approval_process)

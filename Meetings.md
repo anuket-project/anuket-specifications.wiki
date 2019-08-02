@@ -1,5 +1,5 @@
 <a name="meeeting_times"></a>
-## Meeting times
+## Meetings
 
 ### Reference Model
 

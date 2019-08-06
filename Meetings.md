@@ -5,7 +5,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Thursday at 14:00 BST**. Zoom Id to be shared soon | |
+| Master Meeting | Every **Thursday at 14:00 BST**. Zoom ID to be shared soon | |
 | Chapter 1 - Introduction | TBC. | |
 | Chapter 2 - VNF requirements and analysis | TBC.| |
 | Chapter 3 - Modelling | TBC. | |
@@ -21,4 +21,4 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | TBC. | |
+| Master Meeting | Every **Tuesday at 13:00 BST**. Zoom ID to be shared soon| |

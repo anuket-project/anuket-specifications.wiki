@@ -6,7 +6,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Thursday at 14:00 BST**. Zoom ID to be shared soon | |
+| Master Meeting | Every **Thursday at 14:00 BST**. https://verizonone.webex.com/verizonone/j.php?MTID=m5a45dc2e457c97b008690db14d6f23f9 | |
 | Chapter 1 - Introduction | TBC. | |
 | Chapter 2 - VNF requirements and analysis | TBC.| |
 | Chapter 3 - Modelling | TBC. | |

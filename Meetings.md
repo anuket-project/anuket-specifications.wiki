@@ -7,9 +7,9 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Master Meeting | Every **Thursday at 14:00 BST**. First Meeting on **22nd** August | |
-| Chapter 1 - Introduction | TBC. | |
+| Chapter 1 - Introduction | Every **Monday at 15:00 BST**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/j.php?MTID=m518b279a19d17ecd66f65bb6d4758995 -- Id 593 549 422| |
 | Chapter 2 - VNF requirements and analysis | TBC.| |
-| Chapter 3 - Modelling | TBC. | |
+| Chapter 3 - Modelling | Every **Monday at 15:00 BST**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/j.php?MTID=m518b279a19d17ecd66f65bb6d4758995 -- Id 593 549 422 | |
 | Chapter 4 - Infrastructure Abstraction | TBC | |
 | Chapter 5 - Featureset and Requirements from Infrastructure | TBC | |
 | Chapter 6 - External Interfaces | Every **Monday at 13:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371 | |

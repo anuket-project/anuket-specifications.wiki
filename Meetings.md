@@ -12,10 +12,10 @@
 | Chapter 3 - Modelling | TBC. | |
 | Chapter 4 - Infrastructure Abstraction | TBC | |
 | Chapter 5 - Featureset and Requirements from Infrastructure | TBC | |
-| Chapter 6 - External Interfaces | Every **Monday at 14:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371 | |
+| Chapter 6 - External Interfaces | Every **Monday at 13:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371 | |
 | Chapter 7 - Security Guidelines | TBC | |
 | Chapter 8 - Compliance and Verification | TBC | |
-| Chapter 9 - Life Cycle Management | Every **Monday at 14:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371   | |
+| Chapter 9 - Life Cycle Management | Every **Monday at 13:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371   | |
 | Chapter 10 - GAPS | TBC | |
 
 <a name="ref_arch"></a>

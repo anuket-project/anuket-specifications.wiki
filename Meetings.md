@@ -39,4 +39,4 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | OPNFV Technical Discussion | Every **Monday at 15:00 BST**. [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion)| [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion) |
-| OPNFV Technical Steering Committee | Every **Tuesday at 15:00 BST**. [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC)| [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC) |
+| OPNFV Technical Steering Committee | Every **Tuesday at 14:00 BST**. [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC)| [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC) |

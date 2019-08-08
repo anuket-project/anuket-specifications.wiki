@@ -34,8 +34,6 @@
 <a name="relevant"></a>
 ### Relevant Meeting
 
-<a name="governance"></a>
-### Governance Meeting
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | OPNFV Technical Discussion | Every **Monday at 15:00 BST**. [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion)| [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion) |

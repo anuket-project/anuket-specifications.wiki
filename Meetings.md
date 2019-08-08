@@ -19,7 +19,7 @@
 | Chapter 4 - Infrastructure Abstraction | Every **Wednesday at 14:00 BST**. First Meeting on **14th August**. Link TBD. (Includes Ch. 2, 4 & 5) | |
 | Chapter 5 - Featureset and Requirements from Infrastructure | Every **Wednesday at 14:00 BST**. First Meeting on **14th August**. Link TBD. (Includes Ch. 2, 4 & 5) | |
 | Chapter 6 - External Interfaces | Every **Monday at 13:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371 | |
-| Chapter 7 - Security Guidelines | TBC | |
+| Chapter 7 - Security Guidelines | Every **Wednesday at 13:00 BST**. First Meeting on **14th** August. https://teamtelstra.webex.com/teamtelstra/j.php?MTID=mbcd107fd3cd353546548054a43879507 -- Id 571 182 795 | |
 | Chapter 8 - Compliance and Verification | TBC | |
 | Chapter 9 - Life Cycle Management | Every **Monday at 13:00 BST**. First Meeting on **12th** August. https://attcorp.webex.com/join/pg683k -- Id 739 623 371   | |
 | Chapter 10 - GAPS | TBC | |

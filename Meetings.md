@@ -5,7 +5,7 @@
 ### Governance Meeting
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Governance Meeting | Every **Thursday at 13:00 BST**. https://attcorp.webex.com/join/mc2472| |
+| CNTT Governance Meeting | Every **Thursday at 13:00 BST**. https://wiki.lfnetworking.org/display/LN/Common+NFVI+Governance| |
 
 <a name="ref_model"></a>
 ### Reference Model

@@ -29,7 +29,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Tuesday at 13:00 BST**. First Meeting on **13th** August. https://verizonone.webex.com/verizonone/j.php?MTID=m05516f077b7eec5d3363d2c6227afdce| |
+| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092?status=success| |
 
 <a name="relevant"></a>
 ### Relevant Meeting

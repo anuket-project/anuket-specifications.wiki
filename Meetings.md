@@ -12,7 +12,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Thursday at 14:00 BST**. First Meeting on **22nd** August | |
+| Master Meeting | Every **Thursday at 13:00 UTC**. https://zoom.us/j/802613345 | |
 | Chapter 1 - Introduction | Every **Monday at 15:00 BST**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/j.php?MTID=m518b279a19d17ecd66f65bb6d4758995 -- Id 593 549 422| |
 | Chapter 2 - VNF requirements and analysis | Every **Wednesday at 14:00 BST** -- First Meeting on **14th** August -- Includes Ch. 2, 4 & 5<br /> [Click Here to Join Webex](https://attcorp.webex.com/attcorp/j.php?MTID=m676fe65fb7d01c2e0d103f06d14aa60d) -- ID: 731 802 587 / **Password: REFM@CNTT1** | |
 | Chapter 3 - Modelling | Every **Monday at 15:00 BST**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/j.php?MTID=m518b279a19d17ecd66f65bb6d4758995 -- Id 593 549 422 | |

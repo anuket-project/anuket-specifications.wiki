@@ -5,7 +5,7 @@
 ### Governance Meeting
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Governance Meeting | Every **Thursday at 13:00 BST**. https://wiki.lfnetworking.org/display/LN/Common+NFVI+Governance| |
+| CNTT Governance Meeting | Every **Thursday at 12:00 UTC**. https://zoom.us/j/639489527| |
 
 <a name="ref_model"></a>
 ### Reference Model

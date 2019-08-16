@@ -29,7 +29,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092?status=success| |
+| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092| |
 
 <a name="relevant"></a>
 ### Relevant Meeting

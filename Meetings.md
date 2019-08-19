@@ -29,7 +29,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092| |
+| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092| [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+RA+-+Meeting+Minutes)|
 
 <a name="relevant"></a>
 ### Relevant Meeting

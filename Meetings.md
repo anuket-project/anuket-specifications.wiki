@@ -7,6 +7,12 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | CNTT Governance Meeting | Every **Thursday at 12:00 UTC**. https://zoom.us/j/639489527| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/CNTT+GOV+-+Meeting+Minutes)|
 
+<a name="tech_steering"></a>
+### Technical Steering
+| Meeting Topic | Meeting Details | Minutes |
+|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
+| CNTT Technical Steering Meeting | Every **Wednesday at 11:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+
 <a name="ref_model"></a>
 ### Reference Model
 

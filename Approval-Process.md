@@ -18,7 +18,8 @@ Pull Requests will be approved in two stages:
   - **Approvals during Weekly meetings**:
     - For those Pull requests that require further discussion will be discussed/approved during weekly meetings.
 
-*in case Chapter leads create PRs themselves, then it has to be approved by the Co-Lead for that chapter (if no Co-lead exist for that particular chapter, the Master Co-Lead will need to approve it)
+*In case Chapter leads create PRs themselves, then it has to be approved by the Co-Lead for that chapter (if no Co-lead exist for that particular chapter, the Master Co-Lead will need to approve it).
+
 - **Stage 2 - During Master meetings:** PRs that are approved by Chapter Leads will be approved and merged during weekly master meeting.
   - This is to make sure dependencies are spotted and addressed between chapters or between Reference Model and Reference Architecture.
   - PRs that has been approved by their Chapter leads **can** be approved and merged into master promptly if considered minor.

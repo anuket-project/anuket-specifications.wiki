@@ -4,6 +4,8 @@ Please subscribe to our mailing lists to stay up to date with news, events, meet
 
 [Governance](https://lists.opnfv.org/g/cntt-gov/)
 
+[Technical Steering] (https://lists.opnfv.org/g/cntt-tech-steering)
+
 [Reference Model](https://lists.opnfv.org/g/cntt-tech-refm)
 
 [Reference Architecture](https://lists.opnfv.org/g/cntt-tech-refa)

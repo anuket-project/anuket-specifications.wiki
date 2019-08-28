@@ -10,7 +10,7 @@
 
 The following issues needs to be resolved/addressed for Reference Model prior to Release 2.0.
 
-| Chapter | Total Issues | Release Issues | Open PR | Status for Release | Assignee |
+| Chapter | Total Issues | Release Issues | Open PR | Status for Release | Lead |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
 | Chapter 1 - Intro | [Total Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+01%22+label%3A%22Reference+Model%22+) | [Release Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+01%22+label%3A%22Reference+Model%22+label%3A%22Upcoming+Release%22+) | [Open PR](https://github.com/cntt-n/CNTT/pulls?utf8=✓&q=is%3Apr+is%3Aopen+label%3A%22Reference+Model%22+label%3A%22Chapter+01%22+) | 4: Open, 1: Closed | @Beth |
 | Chapter 2 - Requirements | [Total Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+02%22+label%3A%22Reference+Model%22+) | [Release Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+02%22+label%3A%22Reference+Model%22+label%3A%22Upcoming+Release%22+) | [Open PR](https://github.com/cntt-n/CNTT/pulls?utf8=✓&q=is%3Apr+is%3Aopen+label%3A%22Reference+Model%22+label%3A%22Chapter+02%22+) | 1: Open, 0: Closed | @Ahmed |
@@ -27,7 +27,7 @@ The following issues needs to be resolved/addressed for Reference Model prior to
 
 The following issues needs to be resolved/addressed for Reference Architecture prior to Release 2.0.
 
-| Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
+| Chapter | Total Issues | Release Issues | WIP PR | Status | Lead |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
 | Chapter 1 - Intro | 0 | 0 | 0 | 0 out of 0 resolved | None |
 | Chapter 2 - Requirements | 1 | 1 | 1 | 0 out of 1 resolved | @Rabi |

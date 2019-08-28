@@ -12,7 +12,7 @@ The following issues needs to be resolved/addressed for Reference Model prior to
 
 | Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
-| Chapter 1 - Intro | |  |  |  |  |
+| Chapter 1 - Intro | [Total Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+01%22+label%3A%22Reference+Model%22+) |  |  |  |  |
 | Chapter 2 - Requirements |  |  |  |  |  |
 | Chapter 3 - Model |  |  |  |  |  |
 | Chapter 4 - Abstraction |  |  |  |  |  |

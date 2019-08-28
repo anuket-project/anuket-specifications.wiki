@@ -11,6 +11,7 @@
   * [License](https://github.com/cntt-n/CNTT/blob/master/LICENSE)
 * [**Logistics**](#)
   * [Meetings](Meetings)
+  * [Meetings Minutes](Meeting-Minutes)
   * [Upcoming Events](Upcoming-Events)
   * [Past Events](Past-Events)
 * [**Contact Us**](#)

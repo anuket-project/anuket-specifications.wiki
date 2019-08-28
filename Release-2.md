@@ -10,26 +10,26 @@
 
 The following issues needs to be resolved/addressed for Reference Model prior to Release 2.0.
 
-| Chapter | Issues | WIP PR | Status | Assignee |
-|-------------------|-------|----|--------|----------|
-| Chapter 1 - Intro | Req1 |  |  |  |
-| Chapter 2 - Requirements |  |  |  |  |
-| Chapter 3 - Model |  |  |  |  |
-| Chapter 4 - Abstraction |  |  |  |  |
-| Chapter 5 - Features |  |  |  |  |
-| Chapter 6 - External Interfaces |  |  |  |  |
-| Chapter 7 - Security |  |  |  |  |
-| Chapter 8 - Compliance & Verification |  |  |  |  |
-| Chapter 9 - Operators |  |  |  |  |
+| Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
+|---------------------------------------|--------------|----------------|--------|--------|----------|
+| Chapter 1 - Intro | Req1 |  |  |  |  |
+| Chapter 2 - Requirements |  |  |  |  |  |
+| Chapter 3 - Model |  |  |  |  |  |
+| Chapter 4 - Abstraction |  |  |  |  |  |
+| Chapter 5 - Features |  |  |  |  |  |
+| Chapter 6 - External Interfaces |  |  |  |  |  |
+| Chapter 7 - Security |  |  |  |  |  |
+| Chapter 8 - Compliance & Verification |  |  |  |  |  |
+| Chapter 9 - Operators |  |  |  |  |  |
 
 <a name="RefA-Planning"></a>
 ### Reference Architecture
 
 The following issues needs to be resolved/addressed for Reference Architecture prior to Release 2.0.
 
-| Chapter | Issues | WIP PR | Status | Assignee |
-|-------------------|-------|----|--------|----------|
-| Chapter 1 - Intro | [233 - Principles](https://github.com/cntt-n/CNTT/issues/233)|  |  |  |
-| Chapter 2 - Requirements |  |  |  |  |
-| Chapter 3 - High Level |  |  |  |  |
-| Chapter 4 - Component Level |  |  |  |  |
+| Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
+|---------------------------------------|--------------|----------------|--------|--------|----------|
+| Chapter 1 - Intro | Req1 |  |  |  |  |
+| Chapter 2 - Requirements |  |  |  |  |  |
+| Chapter 3 - High Level |  |  |  |  |  |
+| Chapter 4 - Component Level |  |  |  |  |  |

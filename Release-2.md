@@ -29,7 +29,7 @@ The following issues needs to be resolved/addressed for Reference Architecture p
 
 | Chapter | Issues | WIP PR | Status | Assignee |
 |-------------------|-------|----|--------|----------|
-| Chapter 1 - Intro | |  |  |  |
+| Chapter 1 - Intro | [233 - Principles](https://github.com/cntt-n/CNTT/issues/233)|  |  |  |
 | Chapter 2 - Requirements |  |  |  |  |
 | Chapter 3 - High Level |  |  |  |  |
 | Chapter 4 - Component Level |  |  |  |  |

@@ -1,8 +1,6 @@
-<a name="Release 2.0"></a>
-## Release 2.0
 
 
-Target Release Date: 20th Sep 2019
+**Target Release Date:** 20th Sep 2019
 
 <a name="Planning"></a>
 ## Planning

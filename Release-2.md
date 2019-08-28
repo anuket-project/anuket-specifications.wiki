@@ -29,7 +29,7 @@ The following issues needs to be resolved/addressed for Reference Architecture p
 
 | Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
-| Chapter 1 - Intro | Req1 |  |  |  |  |
-| Chapter 2 - Requirements |  |  |  |  |  |
-| Chapter 3 - High Level |  |  |  |  |  |
-| Chapter 4 - Component Level |  |  |  |  |  |
+| Chapter 1 - Intro | 0 | 0 | 0 | 0 out of 0 resolved | None |
+| Chapter 2 - Requirements | 1 | 1 | 1 | 0 out of 1 resolved | @Rabi |
+| Chapter 3 - High Level | 1 | 1 | 1 | 0 out of 1 resolved | @Pankaj |
+| Chapter 4 - Component Level | 1 | 1 | 0 | 0 out of 1 resolved | @Ian |

@@ -12,7 +12,7 @@ The following issues needs to be resolved/addressed for Reference Model prior to
 
 | Chapter | Total Issues | Release Issues | WIP PR | Status | Assignee |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
-| Chapter 1 - Intro | Req1 |  |  |  |  |
+| Chapter 1 - Intro | |  |  |  |  |
 | Chapter 2 - Requirements |  |  |  |  |  |
 | Chapter 3 - Model |  |  |  |  |  |
 | Chapter 4 - Abstraction |  |  |  |  |  |

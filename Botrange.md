@@ -20,7 +20,7 @@ The following Generic issues needs to be resolved/addressed prior to Botrange Re
 <a name="RefM-Planning"></a>
 ### Reference Model
 
-The following issues needs to be resolved/addressed for Reference Model prior to Release 2.0.
+The following issues needs to be resolved/addressed for Reference Model prior to Botrange Release.
 
 | Chapter | Total Issues | Release Issues | Open PR | Lead |
 |---------------------------------------|--------------|----------------|--------|----------|
@@ -38,7 +38,7 @@ The following issues needs to be resolved/addressed for Reference Model prior to
 <a name="RefA-Planning"></a>
 ### Reference Architecture
 
-The following issues needs to be resolved/addressed for Reference Architecture prior to Release 2.0.
+The following issues needs to be resolved/addressed for Reference Architecture prior to Botrange Release.
 
 | Chapter | Total Issues | Release Issues | WIP PR | POC |
 |---------------------------------------|--------------|----------------|--------|----------|

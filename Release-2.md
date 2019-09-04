@@ -5,6 +5,18 @@
 <a name="Planning"></a>
 ## Planning
 
+
+
+<a name="General"></a>
+### General
+
+The following Generic issues needs to be resolved/addressed prior to Release 2.0.
+
+| Chapter | Total Issues | Release Issues | AI | POC |
+|---------------------------------------|--------------|----------------|--------|----------|
+| Questions | [Total Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22question%22) | [Release Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22question%22+label%3A%22Botrange+Release%22+) | Add to FAQ | @Jonathan |
+
+
 <a name="RefM-Planning"></a>
 ### Reference Model
 

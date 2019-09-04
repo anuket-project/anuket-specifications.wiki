@@ -10,7 +10,7 @@
 <a name="General"></a>
 ### General
 
-The following Generic issues needs to be resolved/addressed prior to Release 2.0.
+The following Generic issues needs to be resolved/addressed prior to Botrange Release.
 
 | Chapter | Total Issues | Release Issues | AI | POC |
 |---------------------------------------|--------------|----------------|--------|----------|

@@ -30,7 +30,7 @@ The following issues needs to be resolved/addressed for Reference Architecture p
 
 | Chapter | Total Issues | Release Issues | WIP PR | Status | Lead |
 |---------------------------------------|--------------|----------------|--------|--------|----------|
-| Chapter 1 - Intro | 0 | 0 | 0 | 0 out of 0 resolved | None |
+| Chapter 1 - Intro [Total Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+01%22+label%3A%22Reference+Architecture%22+) | [Release Issues](https://github.com/cntt-n/CNTT/issues?utf8=✓&q=is%3Aissue+label%3A%22Chapter+01%22+label%3A%22Reference+Architecture%22+label%3A%22Botrange+Release%22+) | [Open PR](https://github.com/cntt-n/CNTT/pulls?utf8=✓&q=is%3Apr+is%3Aopen+label%3A%22Reference+Model%22+label%3A%22Chapter+01%22+) | 2 out of 5 Resolved | @Jonathan |
 | Chapter 2 - Requirements | 1 | 1 | 1 | 0 out of 1 resolved | @Rabi |
 | Chapter 3 - High Level | 1 | 1 | 1 | 0 out of 1 resolved | @Pankaj |
 | Chapter 4 - Component Level | 1 | 1 | 0 | 0 out of 1 resolved | @Ian |

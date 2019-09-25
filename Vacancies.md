@@ -1,6 +1,6 @@
-#Vacancies
+# Vacancies
 
-## Chapter Leads
+## Needed Roles
 
 | Role | Description | Notes |
 |--------------------|-------------|-------|

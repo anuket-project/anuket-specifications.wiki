@@ -11,7 +11,8 @@ _**Content:**_
 * [**Term of Reference**](#)
   * [Term of Reference](https://github.com/cntt-n/CNTT/blob/master/GSMA_CNTT_Terms_of_Reference.pdf)
   * [Code of Conduct](https://github.com/cntt-n/CNTT/blob/master/CODE_OF_CONDUCT.md)
-  * [License](https://creativecommons.org/licenses/by/4.0/legalcode)
+  * [The License (Creative Commons Attribution 4.0 International)](https://creativecommons.org/licenses/by/4.0/legalcode)
+
 * [**Logistics**](#)
   * [Meetings](Meetings)
   * [Meetings Minutes](Meeting-Minutes)

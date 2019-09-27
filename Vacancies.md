@@ -22,5 +22,9 @@ Please contact **Jonathan Beltran (mailto:jonathan.beltran@att.com)** if you are
 | RA 1 Chapter Co-Lead | Chapter 3 | Experience with OpenStack Architecture and components. |
 | RA 1 Chapter Lead | Chapter 4 | Experience with OpenStack Architecture and components. |
 | RA 1 Chapter Co-Lead | Chapter 4 | Experience with OpenStack Architecture and components. |
+| RA 1 Chapter Lead | Chapter 5 | Experience with OpenStack Architecture and components. |
+| RA 1 Chapter Co-Lead | Chapter 5 | Experience with OpenStack Architecture and components. |
+| RA 1 Chapter Lead | Chapter 6 | Experience with OpenStack Architecture and components. |
+| RA 1 Chapter Co-Lead | Chapter 6 | Experience with OpenStack Architecture and components. |
 
 

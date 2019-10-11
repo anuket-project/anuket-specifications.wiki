@@ -5,7 +5,7 @@ _**Content:**_
   * [CNTT Introduction](https://github.com/cntt-n/CNTT/blob/master/artefacts/CNTT_intro.pdf)
   * [Read the Docs (HTML)](https://cntt-n.github.io/CNTT/)
 * [**Contribute**](#)
-  * [Vacancies](./Vacancies)
+  * [Roles](./Roles)
   * [Mailing Lists](./Mailing-Lists)
   * [Contribution Guidelines](./Contribution-Guidelines)
   * [Approval Process](./Approval-Process)

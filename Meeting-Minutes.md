@@ -14,9 +14,13 @@
 [LFN WIKI CNTT Reference Model Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)
 
 <a name="arch"></a>
-### CNTT Reference Architecture
-[LFN WIKI CNTT Reference Architecture Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+RA+-+Meeting+Minutes)
+### CNTT Reference Architectures
+[LFN WIKI CNTT Reference Architectures Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Architectures)
 
 <a name="arch"></a>
-### CNTT Reference Implementation
-[LFN WIKI CNTT Reference Implementation Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+RI+-+Meeting+Minutes)
+### CNTT Reference Implementations
+[LFN WIKI CNTT Reference Implementations Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Implementations)
+
+<a name="arch"></a>
+### CNTT Reference Certifications
+[LFN WIKI CNTT Reference Certifications Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Certifications)

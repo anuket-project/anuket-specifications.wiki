@@ -19,8 +19,8 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Reference Model Workstreams | TBD | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes) |
-| Reference Architecture 1 (OpenStack) Workstreams | TBD | [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Meeting+Minutes)|
-| Reference Architecture 2 (K8s) Workstreams | TBD | [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Meeting+Minutes)|
+| Reference Architecture 1 (OpenStack) Workstreams | TBD | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Meeting+Minutes)|
+| Reference Architecture 2 (K8s) Workstreams | TBD | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Meeting+Minutes)|
 | Reference Implementation 1 Workstreams | TBD | [LFN CNTT Wiki RI](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Implementations)|
 | Reference Certification 1 Workstreams | TBD | [LFN CNTT Wiki RC](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Certifications)|
 

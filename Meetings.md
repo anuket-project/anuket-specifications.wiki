@@ -13,29 +13,16 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | CNTT Technical Steering Meeting | Every **Wednesday at 11:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 
-<a name="ref_model"></a>
-### Reference Model
+<a name="technical_ws"></a>
+### Technical Workstreams
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Thursday at 13:00 UTC**. https://zoom.us/j/802613345 | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes) |
-| Chapter 1 - Introduction | Every **Monday at 14:00 UTC**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/e.php?MTID=m8b6beeac6a46b1f7f916fb1d31faf09b -- Id 595 470 837 | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 2 - VNF requirements and analysis | Every **Wednesday at 13:00 UTC** -- Includes Ch. 2, 4 & 5<br /> [Click Here to Join Webex](https://attcorp.webex.com/attcorp/j.php?MTID=m5c21acad235bda77e8de259da450736e) -- ID: 738 259 634 / **Password: REFM@CNTT1** | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 3 - Modelling | Every **Monday at 14:00 UTC**. First Meeting on **12th** August. https://verizonone.webex.com/verizonone/e.php?MTID=m8b6beeac6a46b1f7f916fb1d31faf09b -- Id 595 470 837| [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 4 - Infrastructure Abstraction | Every **Wednesday at 13:00 UTC** -- Includes Ch. 2, 4 & 5<br /> [Click Here to Join Webex](https://attcorp.webex.com/attcorp/j.php?MTID=m5c21acad235bda77e8de259da450736e) -- ID: 738 259 634 / **Password: REFM@CNTT1** | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 5 - Feature Set and Requirements from Infrastructure | Every **Wednesday at 13:00 UTC** -- Includes Ch. 2, 4 & 5<br /> [Click Here to Join Webex](https://attcorp.webex.com/attcorp/j.php?MTID=m5c21acad235bda77e8de259da450736e) -- ID: 738 259 634 / **Password: REFM@CNTT1** | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 6 - External Interfaces : **Suspended until new Lead/Co-Lead assigned** | _Every **Monday at 12:00 UTC**. First Meeting on **12th** August.  https://zoom.us/j/862943690 -- Meeting ID: 862 943 690; No meeting on Sept 30th | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)_ |
-| Chapter 7 - Security Guidelines | TBA | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/2019-09-17+-+%5BCNTT+-+RM+-+Ch+7%5D+-+Agenda+and+Meeting+Minutes)|
-| Chapter 8 - Compliance and Verification | Every **Wednesday at 12:00 UTC**. First Meeting on **14th** August. https://zoom.us/j/694881078 | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-| Chapter 9 -  Life Cycle Management : **Suspended until new Lead/Co-Lead assigned**| _Every **Monday at 12:00 UTC**. First Meeting on **12th** August. https://zoom.us/j/862943690 -- Meeting ID: 862 943 690; No meeting on Sept 30th  | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)_|
-| Chapter 10 - GAPS | TBC | [LFN Wiki CNTT RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)|
-
-<a name="ref_arch"></a>
-### Reference Architecture
-
-| Meeting Topic | Meeting Details | Minutes |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Master Meeting | Every **Tuesday at 12:00 UTC**. First Meeting on **13th** August. https://zoom.us/j/926818092| [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+RA+-+Meeting+Minutes)|
+| Reference Model Workstreams | TBD | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes) |
+| Reference Architecture 1 (OpenStack) Workstreams | TBD | [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Architectures)|
+| Reference Architecture 2 (K8s) Workstreams | TBD | [LFN CNTT Wiki RA](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Architectures)|
+| Reference Implementation 1 Workstreams | TBD | [LFN CNTT Wiki RI](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Implementations)|
+| Reference Certification 1 Workstreams | TBD | [LFN CNTT Wiki RC](https://wiki.lfnetworking.org/display/LN/CNTT+Reference+Certifications)|
 
 <a name="relevant"></a>
 ### Relevant Meeting

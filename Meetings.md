@@ -22,7 +22,7 @@
 | Reference Architecture 1 (OpenStack) Workstreams | TBD | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | TBD | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Meeting+Minutes)|
 | Reference Implementation 1 Workstreams | [**Wednesdays @ 12:00 UTC** Click to Join](https://zoom.us/j/694881078) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/display/LN/CNTT+RI1+-+Meeting+Minutes)|
-| Reference Certification 1 Workstreams | TBD | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/display/LN/CNTT+RC1+-+Meeting+Minutes)|
+| Reference Certification 1 Workstreams | (Temporary) [**Wednesdays @ 12:30 UTC** Click to Join](https://zoom.us/j/694881078) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/display/LN/CNTT+RC1+-+Meeting+Minutes)|
 
 <a name="relevant"></a>
 ### Relevant Meeting

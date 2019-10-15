@@ -18,7 +18,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Reference Model Workstreams | [**Wednesdays @ 13:00 UTC**<br /> Click to Join](https://attcorp.webex.com/attcorp/j.php?MTID=m5c21acad235bda77e8de259da450736e) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/%5BCNTT+-+RM+-+Workstreams%5D+Agendas+and+Meeting+Minutes) |
+| Reference Model Workstreams | [**Wednesdays @ 13:00 UTC** Click to Join](https://attcorp.webex.com/attcorp/j.php?MTID=m5c21acad235bda77e8de259da450736e) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/%5BCNTT+-+RM+-+Workstreams%5D+Agendas+and+Meeting+Minutes) |
 | Reference Architecture 1 (OpenStack) Workstreams | TBD | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | TBD | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Meeting+Minutes)|
 | Reference Implementation 1 Workstreams | TBD | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/display/LN/CNTT+RI1+-+Meeting+Minutes)|

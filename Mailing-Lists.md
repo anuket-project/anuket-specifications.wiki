@@ -11,3 +11,5 @@ Please subscribe to our mailing lists to stay up to date with news, events, meet
 [Reference Architecture](https://lists.opnfv.org/g/cntt-tech-refa)
 
 [Reference Implementation](https://lists.opnfv.org/g/cntt-ref-imp) 
+
+[Reference Compliance](https://lists.opnfv.org/g/cntt-tech-refc)

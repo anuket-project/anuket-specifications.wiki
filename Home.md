@@ -1,8 +1,9 @@
-# Welcome to CNTT wiki!
+# Welcome to the CNTT RM, RA, RI, & RC wiki!
 
 _**Content:**_
 * [**Home**](./)
   * [CNTT Introduction](https://github.com/cntt-n/CNTT/blob/master/artefacts/CNTT_intro.pdf)
+  * [CNTT LF Networking Wiki](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=19006035)
   * [Read the Docs (HTML)](https://cntt-n.github.io/CNTT/)
 * [**Contribute**](#)
   * [Roles](./Roles)

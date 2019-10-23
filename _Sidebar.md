@@ -3,7 +3,7 @@
   * [CNTT LF Networking Wiki](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=19006035)
   * [Read the Docs (HTML)](https://cntt-n.github.io/CNTT/)
 * [**Contribute**](#)
-  * [Roles](./Roles)
+  * [Workstreams](./Workstreams)
   * [Mailing Lists](./Mailing-Lists)
   * [Contribution Guidelines](./Contribution-Guidelines)
   * [Approval Process](./Approval-Process)

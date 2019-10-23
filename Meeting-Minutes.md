@@ -11,7 +11,7 @@
 
 <a name="model"></a>
 ### CNTT Reference Model
-[LFN WIKI CNTT Reference Model Meetings Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+RM+-+Meeting+Minutes)
+[LFN WIKI CNTT Reference Model Meetings Minutes](https://wiki.lfnetworking.org/display/LN/RM+-+Workstream+Master+Meetings)
 
 <a name="arch"></a>
 ### CNTT Reference Architectures

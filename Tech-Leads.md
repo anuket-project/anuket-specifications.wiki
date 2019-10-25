@@ -1,21 +1,20 @@
 # Technical Leads
 
-## Reference Model
-| Item/Chapter | Lead | Co-Lead |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------------|
-| Overall | Rabi Abdel (abdel.rabi@vodafone.com) @rabiabdel | Walter Kozlowski (walter.kozlowski@team.telstra.com) @wkozlowski |
-| Chapter 1 - Introduction | Beth Cohen (beth.cohen@one.verizon.com) @bfcohen| |
-| Chapter 2 - VNF requirements and analysis | Ahmed ElSawaf (aelsawaf.c@stc.com.sa) @ASawwaf| |
-| Chapter 3 - Modelling | Bernard Tsai (Bernard.Tsai@telekom.de) @BernardTsai-DT| |
-| Chapter 4 - Infrastructure Capabilities, Metrics, and Catalogue | Mark Shostak (Mark.Shostak@att.com) @markshostak | |
-| Chapter 5 - Feature set and Requirements from Infrastructure | Karine Sevilla (karine.sevilla@orange.com) @karinesevilla | |
-| Chapter 6 - External Interfaces | Pankaj Goyal (pg683k@att.com) @pgoyal01| Samuel Manam (samuel.manam@vodafone.com) @manamsamuel|
-| Chapter 7 - Security Guidelines | Walter Kozlowski (walter.kozlowski@team.telstra.com) @walterkozlowski | Mike Bustamente (mb100w@att.com) |
-| Chapter 8 - Compliance and Verification | Mike Fix (mf4716@att.com) @mf4716 | Kyle Greenwell (Kyle.Greenwell@VerizonWireless.com) @kagreenwell |
-| Chapter 9 - Life Cycle Management | Tom Kivlin (tom.kivlin@vodafone.com) @tomkivlin| |
-| Chapter 10 - GAPS | JONATHAN BELTRAN (jb788y@att.com) @jbeltranatl| |
-
-## Reference Architecture
-| Item/Chapter | Lead | Co-Lead |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------------|
-| Overall | Rabi Abdel (abdel.rabi@vodafone.com) @rabiabdel | Walter Kozlowski (walter.kozlowski@team.telstra.com) @wkozlowski |
+| WorkStream         | Lead                                          | Co-Leads                                                                                                                                                                    |
+|--------------------|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Technical Steering | Rabi Abdel (abdel.rabi@vodafone.com)          | Walter Kozlowski (walter.kozlowski@team.telstra.com), Vincent Seet (vseet@globe.com.ph), Lingli Deng (denglingli@chinamobile.com), Ulrich Kleber (ulrich.kleber@huawei.com) |
+| RM Core            | Mark Shostak (Mark.Shostak@att.com)           | Kelvin Edmison (kelvin.edmison@nokia.com), Ulrich Kleber (ulrich.kleber@huawei.com)                                                                                         |
+| RM Ops             | Ahmed ElSawaf (aelsawaf.c@stc.com.sa)         | Beth Cohen (beth.cohen@verizon.com)                                                                                                                                         |
+| RM Com             | Victor Gao (victor.gao@huawei.com)            | Yan Yang (yangyanyj@chinamobile.com)                                                                                                                                        |
+| RA1 Core           | Pankaj Goyal (pgoyal@att.com)                 | Ian Gardner (ian.gardner@vodafone.com)                                                                                                                                      |
+| RA1 Ops            | Karine Sevilla (karine.sevilla@orange.com)    | Ian Gardner (ian.gardner@vodafone.com)                                                                                                                                      |
+| RA1 Dev            | Sukhdev Kapur (sukhdev@juniper.net)           | TBA                                                                                                                                                                         |
+| RA2 Core           | Tom Kivlin (tom.kivlin@vodafone.com )         | Gergely Csatari (gergely.csatari@nokia.com), Tamas Zsiros (tamas.zsiros@ericsson.com), Xu Yang (yangxu5@huawei.com)                                                         |
+| RA2 Ops            | Tom Kivlin (tom.kivlin@vodafone.com)          | Mike Bustamente (mb100w@att.com), Walter Kozlowski (walter.kozlowski@team.telstra.com)                                                                                      |
+| RA2 Dev            | Rabi Abdel (abdel.rabi@vodafone.com)          | Pankaj Goyal (pgoyal@att.com), Sukhdev Kapur (sukhdev@juniper.net)                                                                                                          |
+| RI1 Core           | Fu Qiao (fuqiao@chinamobile.com)              | TBA                                                                                                                                                                         |
+| RI1 Labs           | Rajesh Rajamani (rajesh.rajamani@spirent.com) | TBA                                                                                                                                                                         |
+| RI1 Dev            | Cedric Ollivier (cedric.ollivier@orange.com)  | Rex Lee (limingjiang@huawei.com), Lei Huang (huangleiyjy@chinamobile.com)                                                                                                   |
+| RC1 NFVI           | Mike Fix (michael.fix@att.com)                | Rajesh Rajamani (rajesh.rajamani@spirent.com), Dan Xu (xudan16@huawei.com)                                                                                                  |
+| RC1 VNF            | Mike Fix (michael.fix@att.com)                | Kanagaraj Manickam (kanagaraj.manickam@huawei.com), Yan Yang (yangyanyj@chinamobile.com)                                                                                    |
+| RC1 Dev            | Cedric Ollivier (cedric.ollivier@orange.com)  | Kanagaraj Manickam (kanagaraj.manickam@huawei.com), Yan Yang (yangyanyj@chinamobile.com)                                                                                    |

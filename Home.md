@@ -1,4 +1,4 @@
-# Welcome to the CNTT RM, RA, RI, & RC wiki!
+# Welcome to the CNTT wiki!
 
 _**Content:**_
 * [**Home**](./)

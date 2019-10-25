@@ -23,6 +23,7 @@ _**Content:**_
 * [**Contact Us**](#)
   * [Technical Leads](Tech-Leads)
   * [Governance](Governance)
+  * [GitHub Committers](Committers)
 * [**Releases**](#)
   * [Release 1.0](Release-1)  
   * [Botrange](Botrange)

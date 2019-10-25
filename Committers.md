@@ -42,6 +42,7 @@ Committers are individuals who has write access to the repository. It gives the 
 | yangyanyj       | Invitation Sent ... |
 | xudan16         | Invitation Sent ... |
 | rrajesh70       | Invitation Sent ... |
+| acmacm          | Invitation Sent ... |
 
 if you would like to be added as a committer:
 * Get Active in the community by providing input to issues, PRs, etc.

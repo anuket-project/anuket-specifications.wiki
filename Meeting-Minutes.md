@@ -3,7 +3,7 @@
 
 <a name="governance"></a>
 ### Governance Meeting
-[LFN WIKI CNTT Governance Meeting Minutes](https://wiki.lfnetworking.org/display/LN/CNTT+GOV+-+Meeting+Minutes)
+[LFN WIKI CNTT Governance Meeting Minutes](https://wiki.lfnetworking.org/display/LN/Meeting+Minutes)
 
 <a name="tech-steering"></a>
 ### Technical Steering

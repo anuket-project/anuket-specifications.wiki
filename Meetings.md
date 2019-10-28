@@ -11,7 +11,7 @@
 ### Governance Workstreams
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Governance Strategy & Oversight | Every **Monday at XX:00 UTC**. https://zoom.us/j/916066798 | [LFN CNTT Wiki Gov Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
+| Community Strategy & Oversight | Every **Monday at XX:00 UTC**. https://zoom.us/j/916066798 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
 
 <a name="tech_steering"></a>
 ### Technical Steering

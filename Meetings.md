@@ -1,8 +1,8 @@
-<a name="meeeting_times"></a>
+<a name="meeting_times"></a>
 ## Meetings
 
 <a name="governance"></a>
-### Governance Meeting
+### Governance Meetings
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | CNTT Governance Meeting | Every **Thursday at 12:00 UTC**. https://zoom.us/j/639489527| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/CNTT+GOV+-+Meeting+Minutes)|

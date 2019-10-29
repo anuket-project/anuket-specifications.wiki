@@ -13,11 +13,14 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Community Strategy & Oversight | Initial Kickoff 10/28 **Monday at 23:00 UTC**. https://zoom.us/j/916066798 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
 
+
+
 <a name="tech_steering"></a>
 ### Technical Steering
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | CNTT Technical Steering Meeting | Every **Wednesday at 11:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| Marketing and Communication | Initial Kickoff 10/30 **Wednesday at 15:00 UTC**. | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
 
 <a name="technical_ws"></a>
 ### Technical Workstreams

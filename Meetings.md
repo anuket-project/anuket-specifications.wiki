@@ -12,7 +12,7 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Community Strategy & Oversight | Initial Kickoff 10/28 **Monday at 23:00 UTC**. https://zoom.us/j/916066798 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
-| Marketing and Communication | Initial Kickoff 10/30 **Wednesday at 15:00 UTC**. | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
+| Marketing and Communication | Every **Wednesday at 1100 New York time**.  (To be standardized after the time change.) | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
 
 
 <a name="tech_steering"></a>

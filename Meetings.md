@@ -19,7 +19,7 @@
 ### Technical Steering
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Technical Steering Meeting | Every **Wednesday at 11:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| CNTT Technical Steering Meeting | Every **Wednesday at 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 
 <a name="technical_ws"></a>
 ### Technical Workstreams

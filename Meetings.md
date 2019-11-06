@@ -5,21 +5,21 @@
 ### Governance Steering
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Governance Steering Meeting | Every **Thursday at 14:00 UTC**. https://zoom.us/j/639489527| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/CNTT+GOV+-+Meeting+Minutes)|
+| CNTT Governance Steering Meeting | Every **Thursday @ 14:00 UTC**. https://zoom.us/j/639489527| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/CNTT+GOV+-+Meeting+Minutes)|
 
 <a name="governance_ws"></a>
 ### Governance Workstreams
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Community Strategy & Oversight | **Every Tuesday at 14:00 UTC**. https://zoom.us/j/5960599463 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
-| Marketing and Communication | Every **Wednesday at 15:00 UTC** | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
-| Business - Technical Metrics | Every Two Weeks **Tuesday at 16:00 UTC** | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
+| Community Strategy & Oversight | **Every Tuesday @ 14:00 UTC**. https://zoom.us/j/5960599463 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
+| Marketing and Communication | Every **Wednesday @ 15:00 UTC** | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
+| Business - Technical Metrics | Every Two Weeks **Tuesday @ 16:00 UTC** | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
 
 <a name="tech_steering"></a>
 ### Technical Steering
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Technical Steering Meeting | Every **Wednesday at 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| CNTT Technical Steering Meeting | Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 
 <a name="technical_ws"></a>
 ### Technical Workstreams

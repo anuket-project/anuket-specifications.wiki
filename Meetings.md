@@ -13,7 +13,7 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Community Strategy & Oversight | Initial Kickoff 10/28 **Monday at 23:00 UTC**. https://zoom.us/j/916066798 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
 | Marketing and Communication | Every **Wednesday at 1100 New York time**.  (To be standardized after the time change.) | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
-
+| Business - Technical Metrics | Every Two Weeks **Tuesdays at 1100 New York time** | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
 
 <a name="tech_steering"></a>
 ### Technical Steering

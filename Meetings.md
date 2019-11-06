@@ -12,7 +12,7 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Community Strategy & Oversight | **Every Tuesday at 14:00 UTC**. https://zoom.us/j/5960599463 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
-| Marketing and Communication | Every **Wednesday at 1100 New York time**.  (To be standardized after the time change.) | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
+| Marketing and Communication | Every **Wednesday at 15:00 UTC** | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
 | Business - Technical Metrics | Every Two Weeks **Tuesday at 16:00 UTC** | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
 
 <a name="tech_steering"></a>

@@ -8,4 +8,4 @@ Prague Congress Center, Prague, Czech Republic
 
 [Register](https://events19.linuxfoundation.org/events/lf-networking-ddf-plugfest-2020/)
 
-Wiki: (https://wiki.lfnetworking.org/display/LN/CNTT+Technical+F2F+Work+Shop%2C+January+2020)
+Wiki: https://wiki.lfnetworking.org/display/LN/CNTT+Technical+F2F+Work+Shop%2C+January+2020

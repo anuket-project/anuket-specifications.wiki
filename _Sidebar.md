@@ -20,7 +20,7 @@
 * [**Contact Us**](#)
   * [Technical Leads](Tech-Leads)
   * [Governance](Governance)
-  * [GitHub Committers](Committers)
+  * [Voting Representatives](Voting-Representatives)
 * [**Releases**](#)
   * [Release 1.0](Release-1)  
   * [Botrange](Botrange)

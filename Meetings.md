@@ -30,8 +30,8 @@
 | Reference Model Workstreams | [**Wednesdays @ 14:00 UTC** Click to Join](https://attcorp.webex.com/attcorp/j.php?MTID=mca73f319563b73315982fe9e37eb1be5) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/RM+-+Workstream+Master+Meetings) |
 | Reference Architecture 1 (OpenStack) Workstreams | [**Mondays @ 15:00 UTC** https://zoom.us/j/862943690]( https://zoom.us/j/862943690) | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | [**Thursdays @ 15:00 UTC** https://zoom.us/j/930366918](https://zoom.us/j/930366918) | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
-| Reference Implementation 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/display/LN/CNTT+RI1+-+Meeting+Minutes)|
-| Reference Implementation 1 Workstreams (Status Sync call/Asia Friendly)| [**Wednesdays @ 1:30 UTC** https://zoom.us/j/13451493167](https://zoom.us/j/13451493167) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/display/LN/CNTT+RI1+-+Meeting+Minutes)|
+| Reference Implementation 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
+| Reference Implementation 1 Workstreams (Status Sync call/Asia Friendly)| [**Wednesdays @ 1:30 UTC** https://zoom.us/j/13451493167](https://zoom.us/j/13451493167) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Certification 1 Workstreams | [**Wednesdays @ 13:30 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/display/LN/CNTT+RC1+-+Meeting+Minutes)|
 
 <a name="relevant"></a>

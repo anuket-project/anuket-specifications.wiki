@@ -17,10 +17,11 @@
 | Release & Lifecycle Management | Initial Call **Wednesday 11/12 @ 1:00 UTC**. https://zoom.us/j/218895860 | [LFN CNTT Wiki Release & Lifecycle Management](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822752)|
 
 <a name="tech_steering"></a>
-### Technical Steering
+### Technical Steering Committee
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Technical Steering Meeting | Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| CNTT Technical Master Meeting | Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| CNTT TSC Meeting - USA/Europe | Every **Tuesday @ 12:00 UTC**. https://zoom.us/j/665613608| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 
 <a name="technical_ws"></a>
 ### Technical Workstreams

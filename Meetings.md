@@ -28,7 +28,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Reference Model Workstreams | [**Wednesdays @ 14:00 UTC** Click to Join](https://attcorp.webex.com/attcorp/j.php?MTID=m6b289eb8196ecef51bbe88c09af88299) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/RM+-+Workstream+Master+Meetings) |
+| <a name="RM_ws"></a>Reference Model Workstreams | [**Wednesdays @ 14:00 UTC** Click to Join](https://attcorp.webex.com/attcorp/j.php?MTID=m6b289eb8196ecef51bbe88c09af88299) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/display/LN/RM+-+Workstream+Master+Meetings) |
 | Reference Architecture 1 (OpenStack) Workstreams | [**Mondays @ 15:00 UTC** https://zoom.us/j/862943690]( https://zoom.us/j/862943690) | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | [**Thursdays @ 15:00 UTC** https://zoom.us/j/930366918](https://zoom.us/j/930366918) | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
 | Reference Implementation 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|

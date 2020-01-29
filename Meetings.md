@@ -20,7 +20,7 @@
 ### Technical Steering Committee
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Technical Master Meeting | Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
+| CNTT Technical Master Meeting | Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/773660119| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/2020+-+Technical+Master+Meetings)|
 | CNTT TSC Meeting - USA/Europe | Every **Other Tuesday @ 12:00 UTC** (starting 28th Jan). https://zoom.us/j/665613608| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 | CNTT TSC Meeting - Asia | Every **Other Thursday @ 09:30 UTC** (starting 6th Feb). https://zoom.us/j/470101817| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/CNTT+Technical+Steering+-+Meeting+Minutes)|
 <a name="technical_ws"></a>

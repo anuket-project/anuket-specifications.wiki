@@ -22,6 +22,7 @@ _**Content:**_
   * [Past Events](Past-Events)
 * [**Contact Us**](#)
   * [Technical Leads](Tech-Leads)
+  * [Technical Officers](Tech-Officers)
   * [Governance](Governance)
   * [Voting Representatives](Voting-Representatives)
 * [**Releases**](#)

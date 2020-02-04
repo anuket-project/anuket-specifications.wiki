@@ -18,16 +18,3 @@
 | RC1 NFVI           | Mike Fix (michael.fix@att.com)                | Rajesh Rajamani (rajesh.rajamani@spirent.com), Dan Xu (xudan16@huawei.com)                                                                                                  |
 | RC1 VNF            | Mike Fix (michael.fix@att.com)                | Kanagaraj Manickam (kanagaraj.manickam@huawei.com), Yan Yang (yangyanyj@chinamobile.com)                                                                                    |
 | RC1 Dev            | Cedric Ollivier (cedric.ollivier@orange.com)  | Kanagaraj Manickam (kanagaraj.manickam@huawei.com), Yan Yang (yangyanyj@chinamobile.com)                                                                                    |
-
-# Technical Officers
-
-|  	| Officer(s) 	| Notes 	|
-|-----------------------------	|-----------------	|-------	|
-| Chief Technical Editor 	| Beth Cohen (beth.cohen@verizon.com)|  	|
-| Technical Releases Manager(s) 	| Cedric Ollivier (cedric.ollivier@orange.com), Prabhu Balan (prabhu.balan1@vodafone.com) 	|  	|
-| Tooling and Automation 	| Scott Steinbrueck (ss7247@att.com), Cedric Ollivier (cedric.ollivier@orange.com), Gergely Csatari (gergely.csatari@nokia.com) |  	|
-| ONAP Technical Coordinator 	|  	|  	|
-| OPNFV Technical Coordinator 	|  	|  	|
-| CNCF Technical Coordinator 	|  	|  	|
-| CVC Technical Coordinator 	|  	|  	|
-| Open Networking Foundation 	|  	|  	|

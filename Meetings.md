@@ -12,7 +12,7 @@
 ### Governance Workstreams
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Community Strategy & Oversight | **Every Tuesday @ 13:00 UTC**. https://zoom.us/j/5960599463 | [LFN CNTT Wiki Com Strategy & Oversight](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
+
 | Marketing and Communication | Every **Monday @ 20:00 UTC**. https://zoom.us/j/958056867 | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
 | Business - Technical Metrics | Every Two Weeks **Tuesday @ 15:00 UTC**. https://zoom.us/j/587034418 | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
 | Release & Lifecycle Management | Every **Tuesday @ 18:30 UTC**. https://zoom.us/j/102107514 | [LFN CNTT Wiki Release & Lifecycle Management](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822752)|

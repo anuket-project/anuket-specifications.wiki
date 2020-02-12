@@ -12,7 +12,7 @@
 ### Governance Workstreams
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Marketing and Communication | Every **Monday @ 20:00 UTC**. https://zoom.us/j/958056867 | [LFN CNTT Wiki Marketing and Communication](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822756)|
+| Marketing, Metrics, and Adoption (MMA) | Every **Tuesday @ 14:00 UTC**. (ZOOM LINK TBD)| [LFN CNTT Wiki Marketing, Metrics, and Adoption](MEETING WIKI TBD)|
 | Business - Technical Metrics | Every Two Weeks **Tuesday @ 15:00 UTC**. https://zoom.us/j/587034418 | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
 
 

@@ -13,7 +13,7 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | Marketing, Metrics, and Adoption (MMA) | Every **Tuesday @ 14:00 UTC**. (ZOOM LINK TBD)| [LFN CNTT Wiki Marketing, Metrics, and Adoption](MEETING WIKI TBD)|
-| Business - Technical Metrics | Every Two Weeks **Tuesday @ 15:00 UTC**. https://zoom.us/j/587034418 | [LFN CNTT Wiki Business - Technical Metrics](https://wiki.lfnetworking.org/display/LN/Business+%7C+Technical+Metrics)|
+
 
 
 <a name="tech_steering"></a>

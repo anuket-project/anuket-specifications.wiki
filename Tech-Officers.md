@@ -10,3 +10,4 @@
 | CNCF Technical Coordinator 	| Gergely Csatari (gergely.csatari@nokia.com) |  	|
 | CVC Technical Coordinator 	| Rabi Abdel (abdel.rabi@vodafone.com) 	|  	|
 | Open Networking Foundation 	| Walter Kozlowski (walter.kozlowski@team.telstra.com) 	|  	|
+| ETSI-NFV 	                | Pierre Lynch (pierre.lynch@keysight.com) 	|  	|

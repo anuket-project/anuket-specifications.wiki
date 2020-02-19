@@ -20,7 +20,9 @@ Wiki: https://wiki.lfnetworking.org/display/LN/CNTT+Developer+F2F+Workshop%2C+Se
 
 
 **January 13 - 16, 2020**
+
 _LFN Developers and Testing Forum_
+
 Prague Congress Center, Prague, Czech Republic
 LFN Developers and Testing Forum
 Wiki: https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25362491

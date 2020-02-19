@@ -24,7 +24,8 @@ Wiki: https://wiki.lfnetworking.org/display/LN/CNTT+Developer+F2F+Workshop%2C+Se
 _LFN Developers and Testing Forum_
 
 Prague Congress Center, Prague, Czech Republic
-LFN Developers and Testing Forum
+LFN Developers and Testing Forum: 
 Wiki: https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25362491
-CNTT Technical Workshop
+
+CNTT Technical Workshop: 
 Wiki: https://wiki.lfnetworking.org/display/LN/CNTT+Technical+F2F+Work+Shop%2C+Prague%2C+January+2020

@@ -32,6 +32,7 @@
 | Reference Architecture 1 (OpenStack) Workstreams | [**Mondays @ 15:00 UTC** https://zoom.us/j/862943690]( https://zoom.us/j/862943690) | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | [**Thursdays @ 15:00 UTC** https://zoom.us/j/930366918](https://zoom.us/j/930366918) | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
 | Reference Implementation 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
+| Reference Implementation 2 Workstream | [**Wednesdays @ 15:00 UTC** https://zoom.us/j/504768362](https://zoom.us/j/504768362) | [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
 | Reference Certification 1 Workstreams | [**Wednesdays @ 13:30 UTC** https://zoom.us/j/694881078](https://zoom.us/j/694881078) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 
 <a name="relevant"></a>

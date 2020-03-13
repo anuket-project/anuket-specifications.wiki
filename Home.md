@@ -23,6 +23,7 @@ _**Content:**_
 * [**Contact Us**](#)
   * [Technical Leads](Tech-Leads)
   * [Technical Officers](Tech-Officers)
+  * [Focus Groups](Focus-Groups)
   * [Governance](Governance)
   * [Voting Representatives](Voting-Representatives)
 * [**Releases**](#)

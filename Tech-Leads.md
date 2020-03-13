@@ -9,3 +9,4 @@
 | RI1           | Fu Qiao (fuqiao@chinamobile.com)              | Rajesh Rajamani (rajesh.rajamani@spirent.com), Cedric Ollivier (cedric.ollivier@orange.com), Rex Lee (limingjiang@huawei.com), Lei Huang (huangleiyjy@chinamobile.com) |
 | RI2           | Tom Kivlin (tom.kivlin@vodafone.com)   | Bill Mulligan (bill.mulligan@loodse.com), Rihab Banday (rihab.banday@ericsson.com) |
 | RC1           | Mike Fix (michael.fix@att.com)                | Rajesh Rajamani (rajesh.rajamani@spirent.com), Dan Xu (xudan16@huawei.com), Kanagaraj Manickam (kanagaraj.manickam@huawei.com), Yan Yang (yangyanyj@chinamobile.com), Cedric Ollivier (cedric.ollivier@orange.com) |
+| Edge           | Ahmed ElSawaf (aelsawaf.c@stc.com.sa)                | Beth Cohen (beth.cohen@verizon.com) |

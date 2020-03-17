@@ -35,7 +35,7 @@
 | Reference Implementation 2 (K8s) Workstream | [**Wednesdays @ 15:00 UTC** https://zoom.us/j/504768362](https://zoom.us/meeting/uJQpcO-grT0oT2eJklThmxR_HOzs7KzRDA/ics?icsToken=98tyKuyoqjwsEteTslz9Y7YqOcHqbM-xjUUcr4lWkCvtDjhhXSvZLPEVGahNNPmB) | [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
 | Reference Certification 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Edge Workstreams | TBD | TBD |
-| Networking FG | TBD | TBD |
+| Networking FG | [**Mondays @ 13:00 UTC** https://zoom.us/j/407200108](https://zoom.us/j/407200108) | TBD |
 
 <a name="relevant"></a>
 ### Relevant Meeting

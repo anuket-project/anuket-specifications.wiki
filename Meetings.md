@@ -28,7 +28,7 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| <a name="RM_ws"></a>Reference Model Workstreams | [**Wednesdays @ 14:00 UTC** https://zoom.us/j/997256543](https://zoom.us/j/997256543) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=28737853) |
+| <a name="RM_ws"></a>Reference Model Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/997256543](https://zoom.us/j/997256543) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=28737853) |
 | Reference Architecture 1 (OpenStack) Workstreams | [**Mondays @ 14:00 UTC** https://zoom.us/j/852737713]( https://zoom.us/j/852737713) | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
 | Reference Architecture 2 (K8s) Workstreams | [**Thursdays @ 15:00 UTC** https://zoom.us/j/930366918](https://zoom.us/meeting/tJctdO-upzoicl-jVEHJdfVE_n1YXrD35A/ics?icsToken=98tyKuCrrjgsHN2UuF39UbItOcH4buHui3JC56lruTfPByZlRzz4Z9t6IJYsRfmB) | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
 | Reference Implementation 1 Workstreams | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|

@@ -30,10 +30,11 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | <a name="RM_ws"></a>Reference Model Workstream | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/997256543](https://zoom.us/j/997256543) | [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=28737853) |
 | Reference Architecture 1 (OpenStack) Workstream | [**Mondays @ 14:00 UTC** https://zoom.us/j/852737713]( https://zoom.us/j/852737713) | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
+| Reference Implementation 1 (OpenStack) Workstream | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
+| Reference Conformance 1 (OpenStack) Workstream | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Architecture 2 (K8s) Workstream | [**Thursdays @ 15:00 UTC** https://zoom.us/j/930366918](https://zoom.us/meeting/tJctdO-upzoicl-jVEHJdfVE_n1YXrD35A/ics?icsToken=98tyKuCrrjgsHN2UuF39UbItOcH4buHui3JC56lruTfPByZlRzz4Z9t6IJYsRfmB) | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
-| Reference Implementation 1 Workstream | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Implementation 2 (K8s) Workstream | [**Wednesdays @ 15:00 UTC** https://zoom.us/j/504768362](https://zoom.us/meeting/uJQpcO-grT0oT2eJklThmxR_HOzs7KzRDA/ics?icsToken=98tyKuyoqjwsEteTslz9Y7YqOcHqbM-xjUUcr4lWkCvtDjhhXSvZLPEVGahNNPmB) | [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
-| Reference Certification 1 Workstream | [**Wednesdays @ 13:00 UTC** https://zoom.us/j/705727904](https://zoom.us/j/705727904) | [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
+| Reference Conformance 2 (K8s) Workstream | TBD | TBD|
 | Edge Workstream | [**Tuesdays @ 17:00 UTC** https://zoom.us/j/801445633](https://zoom.us/j/801445633) | [LFN CNTT Wiki Edge](https://wiki.lfnetworking.org/display/LN/CNTT+Edge) |
 | Networking FG | [**Mondays @ 13:00 UTC** https://zoom.us/j/407200108](https://zoom.us/j/407200108) | [LFN CNTT Wiki NFG](https://wiki.lfnetworking.org/display/LN/CNTT+Networking+FG) |
 

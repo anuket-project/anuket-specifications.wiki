@@ -9,6 +9,7 @@ You can request to join any Workstream:
 - [Join](https://github.com/orgs/cntt-n/teams/ref-c1/members) RC-1 Workstream.
 - [Join](https://github.com/orgs/cntt-n/teams/ref-a2/members) RA-2 Workstream.
 - [Join](https://github.com/orgs/cntt-n/teams/ref-i2/members) RI-2 Workstream.
+- [Join](https://github.com/orgs/cntt-n/teams/ref-c2/members) RC-2 Workstream.
 - [Join](https://github.com/orgs/cntt-n/teams/ref-edge/members) Edge Workstream.
 - [Join](https://github.com/orgs/cntt-n/teams/net-fg/members) Networking Focus Group.
 

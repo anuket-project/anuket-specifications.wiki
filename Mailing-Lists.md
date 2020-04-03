@@ -8,10 +8,10 @@ Please subscribe to our mailing lists to stay up to date with news, events, meet
 
 [Reference Model](https://lists.opnfv.org/g/cntt-tech-refm)
 
-[Reference Architecture](https://lists.opnfv.org/g/cntt-tech-refa)
+[Reference Architectures (RA-1, RA-2)](https://lists.opnfv.org/g/cntt-tech-refa)
 
-[Reference Implementation](https://lists.opnfv.org/g/cntt-ref-imp) 
+[Reference Implementations (RI-1, RI-2)](https://lists.opnfv.org/g/cntt-ref-imp) 
 
-[Reference Conformance](https://lists.opnfv.org/g/cntt-tech-refc)
+[Reference Conformance (RC-1, RC-2)](https://lists.opnfv.org/g/cntt-tech-refc)
 
 [Edge](https://lists.opnfv.org/g/cntt-edge)

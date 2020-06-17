@@ -30,3 +30,4 @@ _**Content:**_
   * [Release 1.0](Release-1)  
   * [Botrange](Botrange)
   * [Snezka](Snezka)
+  * [Baldy](Baldy)

@@ -12,3 +12,4 @@
 | Open Networking Foundation 	| Walter Kozlowski (walter.kozlowski@team.telstra.com) 	|  	|
 | ETSI-NFV 	                | Pierre Lynch (pierre.lynch@keysight.com) 	|  	|
 | Field Trials Technical Officer 	| Scott Steinbrueck (ss7247@att.com) |  	|
+| LFN EUAG 	| Ahmed ElSawaf (aelsawaf.c@stc.com.sa) |  	|

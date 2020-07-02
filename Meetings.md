@@ -6,7 +6,6 @@
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | CNTT Governance Steering Master Meeting | Every **Thursday @ 13:00 UTC**. https://zoom.us/j/340965499| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/Meeting+Minutes)|
-| CNTT Governance Steering Committee Meeting | Every other **Tuesday @ 12:00 UTC**. https://zoom.us/j/5960599463| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=23822748)|
 
 <a name="governance_ws"></a>
 ### Governance Workstreams

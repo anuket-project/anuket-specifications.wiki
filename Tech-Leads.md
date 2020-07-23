@@ -2,7 +2,7 @@
 
 | WorkStream         | Lead                                          | Co-Leads                                                                                                                                                                    |
 |--------------------|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Technical Steering | Rabi Abdel (abdel.rabi@vodafone.com)          | Walter Kozlowski (walter.kozlowski@team.telstra.com),  Ulrich Kleber (ulrich.kleber@huawei.com) |
+| Technical Steering | Scott Steinbrueck (ss7247@att.com)          | Walter Kozlowski (walter.kozlowski@team.telstra.com),  Ulrich Kleber (ulrich.kleber@huawei.com) |
 | RM            | Walter Kozlowski (walter.kozlowski@team.telstra.com), Ahmed ElSawaf (aelsawaf.c@stc.com.sa) | Ulrich Kleber (ulrich.kleber@huawei.com, Beth Cohen (beth.cohen@verizon.com), Victor Gao (victor.gao@huawei.com), Yan Yang (yangyanyj@chinamobile.com), Gergely Csatari (gergely.csatari@nokia.com)|
 | RA1           | Pankaj Goyal (pgoyal@att.com)                 | Ian Gardner (ian.gardner@vodafone.com), Karine Sevilla (karine.sevilla@orange.com), Sukhdev Kapur (sukhdev@juniper.net) |
 | RA2           | Tom Kivlin (tom.kivlin@vodafone.com)         | Gergely Csatari (gergely.csatari@nokia.com), Peter Worndle (peter.worndle@ericsson.com), Xu Yang (yangxu5@huawei.com), Mike Bustamente (mb100w@att.com), Walter Kozlowski (walter.kozlowski@team.telstra.com), Pankaj Goyal (pgoyal@att.com), Sukhdev Kapur (sukhdev@juniper.net)                                                         |

@@ -11,7 +11,7 @@
 ### Governance Workstreams
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Combined CNTT Marketing, Metrics, and Adoption (MMA) | Every **Tuesday @ 13:00 UTC**. https://zoom.us/j/301879308| [LFN CNTT Wiki Marketing, Metrics, and Adoption](MEETING WIKI TBD)|
+| Combined CNTT Marketing, Metrics, and Adoption (MMA) | Every **Tuesday @ 13:00 UTC**. https://zoom.us/j/301879308| [LFN CNTT Wiki Marketing, Metrics, and Adoption](https://wiki.lfnetworking.org/display/LN/Meeting+Agendas+and+Minutes)|
 
 
 

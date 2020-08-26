@@ -44,3 +44,4 @@
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
 | OPNFV Technical Discussion | Every **Monday at 06:00 Pacific**. [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion)| [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion) |
 | OPNFV Technical Steering Committee | Every **Tuesday at 06:00 Pacific**. [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC)| [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC) |
+| OPNFV Release Meeting | Every **Tuesday at 14:00 UTC** https://zoom.us/j/92083092073| [OPNFV Release Link](https://wiki.opnfv.org/display/meetings/Release+Planning) |

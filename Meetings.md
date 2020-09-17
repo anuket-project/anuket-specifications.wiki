@@ -32,7 +32,7 @@
 | Reference Implementation 1 (OpenStack) Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/705727904| [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Conformance 1 (OpenStack) Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/705727904| [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Architecture 2 (K8s) Workstream | Every **Thursday @ 15:00 UTC** https://zoom.us/j/930366918?pwd=WUxIa0tibG9iTmV4NWE1ZHRlYWdxZz09 | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
-| Reference Implementation 2 (K8s) Workstream | Every **Wednesday @ 15:00 UTC** https://zoom.us/j/504768362| [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
+| Reference Implementation 2 (K8s) Workstream | Every **Wednesday @ 15:00 UTC** https://zoom.us/j/504768362?pwd=Y283SzQrZ3lWV1U2ZHcweXR5Y2J4UT09 | [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
 | Reference Conformance 2 (K8s) Workstream | Every **Thursday @ 16:00 UTC** https://zoom.us/j/92317903558| [LFN CNTT Wiki RC2](https://wiki.lfnetworking.org/display/LN/CNTT+RC2+-+Kubernetes) |
 | Edge Workstream | Every **Tuesday @ 17:00 UTC** https://zoom.us/j/801445633?pwd=VEdEemJIcENkQXlaRkIvcFk0ZnRxUT093| [LFN CNTT Wiki Edge](https://wiki.lfnetworking.org/display/LN/CNTT+Edge) |
 | Networking FG | Every **Monday @ 13:00 UTC** https://zoom.us/j/407200108| [LFN CNTT Wiki NFG](https://wiki.lfnetworking.org/display/LN/CNTT+Networking+FG) |

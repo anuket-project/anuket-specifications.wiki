@@ -19,7 +19,7 @@
 ### Technical Steering Committee
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Technical Steering Committee Meeting (TSC)| Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/93582754917?pwd=eno1ME5COXQ1QVRtUDFOLy9kNzIrUT09| [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/2020+-+Technical+Master+Meetings)<br>Please download and import the following iCalendar (.ics) files to your calendar system: https://zoom.us/meeting/tJcof-uvqz8jG9N4CbKySNz8YQhL0KyHSLUs/ics?icsToken=98tyKuCrqzMoHdGRuRiARowqGYqga-3wmClEjfpzyDznKDlgTBmuD9NKHuJUCfDj |
+| CNTT Technical Steering Committee Meeting (TSC)| Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/93582754917?pwd=eno1ME5COXQ1QVRtUDFOLy9kNzIrUT09<br>Please download and import the following iCalendar (.ics) files to your calendar system: https://zoom.us/meeting/tJcof-uvqz8jG9N4CbKySNz8YQhL0KyHSLUs/ics?icsToken=98tyKuCrqzMoHdGRuRiARowqGYqga-3wmClEjfpzyDznKDlgTBmuD9NKHuJUCfDj | [LFN CNTT Wiki Technical Steering](https://wiki.lfnetworking.org/display/LN/2020+-+Technical+Master+Meetings)|
 <a name="technical_ws"></a>
 ### Technical Workstreams
 

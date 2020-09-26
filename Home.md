@@ -31,3 +31,4 @@ _**Content:**_
   * [Botrange](Botrange)
   * [Snezka](Snezka)
   * [Baldy](Baldy)
+  * [Baraque](Baraque)

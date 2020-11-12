@@ -25,15 +25,13 @@
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| <a name="RM_ws"></a>Reference Model Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/997256543?pwd=MWptM0F0Y1NpckhFVUgrZnM2TkJ0Zz09| [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=28737853) |
+| <a name="RM_ws"></a>Reference Model Workstream | Every **Wednesday @ 20:00 UTC** https://zoom.us/j/997256543?pwd=MWptM0F0Y1NpckhFVUgrZnM2TkJ0Zz09| [LFN CNTT Wiki RM](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=28737853) |
 | Reference Architecture 1 (OpenStack) Workstream | Every **Monday @ 15:00 UTC** https://zoom.us/j/852737713?pwd=cFMxbTFpU1ZVdXI5QXZjT0I0OUhJdz09 | [LFN CNTT Wiki RA1](https://wiki.lfnetworking.org/display/LN/CNTT+RA1+-+Workstreams+Meeting+Minutes)|
 | Reference Implementation 1 (OpenStack) Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/705727904| [LFN CNTT Wiki RI1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Conformance 1 (OpenStack) Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/705727904| [LFN CNTT Wiki RC1](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25364128)|
 | Reference Architecture 2 (K8s) Workstream | Every **Thursday @ 15:00 UTC** https://zoom.us/j/930366918?pwd=WUxIa0tibG9iTmV4NWE1ZHRlYWdxZz09 | [LFN CNTT Wiki RA2](https://wiki.lfnetworking.org/display/LN/CNTT+RA2+-+Kubernetes)|
 | Reference Implementation 2 (K8s) Workstream | Every **Wednesday @ 15:00 UTC** https://zoom.us/j/504768362?pwd=Y283SzQrZ3lWV1U2ZHcweXR5Y2J4UT09 | [LFN CNTT Wiki RI2](https://wiki.lfnetworking.org/display/LN/CNTT+RI2+-+Kubernetes)|
 | Reference Conformance 2 (K8s) Workstream | Every **Thursday @ 16:00 UTC** https://zoom.us/j/92317903558| [LFN CNTT Wiki RC2](https://wiki.lfnetworking.org/display/LN/CNTT+RC2+-+Kubernetes) |
-| Edge Workstream | Every **Wednesday @ 13:00 UTC** https://zoom.us/j/997256543?pwd=MWptM0F0Y1NpckhFVUgrZnM2TkJ0Zz09| [LFN CNTT Wiki Edge](https://wiki.lfnetworking.org/display/LN/CNTT+Edge) |
-| Networking FG | Every **Monday @ 13:00 UTC** https://zoom.us/j/407200108| [LFN CNTT Wiki NFG](https://wiki.lfnetworking.org/display/LN/CNTT+Networking+FG) |
 
 <a name="relevant"></a>
 ### Relevant Meeting

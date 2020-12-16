@@ -1,25 +1,6 @@
 <a name="meeting_times"></a>
 ## Meetings
 
-<a name="governance"></a>
-### Governance Steering
-| Meeting Topic | Meeting Details | Minutes |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT Governance Steering Master Meeting | Every **Thursday @ 13:00 UTC**. https://zoom.us/j/340965499?pwd=TGxFSVJUeEdUZzlZMGc0L0VmWUdZUT09| [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/Meeting+Minutes)|
-
-<a name="governance_ws"></a>
-### Governance Workstreams
-| Meeting Topic | Meeting Details | Minutes |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| Combined CNTT Marketing, Metrics, and Adoption (MMA) | Every **Tuesday @ 13:00 UTC**. https://zoom.us/j/301879308?pwd=akJ5N0luemE5d1lNZS9wVEcwaFZkQT09| [LFN CNTT Wiki Marketing, Metrics, and Adoption](https://wiki.lfnetworking.org/display/LN/Meeting+Agendas+and+Minutes)|
-
-
-
-<a name="tech_steering"></a>
-### Technical Steering Committee
-| Meeting Topic | Meeting Details | Minutes |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| CNTT TSC| Every **Wednesday @ 12:00 UTC**. https://zoom.us/j/93582754917?pwd=eno1ME5COXQ1QVRtUDFOLy9kNzIrUT09<br><br>[iCalendar (.ics) file](https://zoom.us/meeting/tJcof-uvqz8jG9N4CbKySNz8YQhL0KyHSLUs/ics?icsToken=98tyKuCrqzMoHdGRuRiARowqGYqga-3wmClEjfpzyDznKDlgTBmuD9NKHuJUCfDj)  | [LFN CNTT TSC Wiki](https://wiki.lfnetworking.org/display/LN/2020+-+Technical+Master+Meetings)|
 <a name="technical_ws"></a>
 ### Technical Workstreams
 
@@ -34,10 +15,13 @@
 | Reference Conformance 2 (K8s) Workstream | Every **Thursday @ 16:00 UTC** https://zoom.us/j/92317903558| [LFN CNTT Wiki RC2](https://wiki.lfnetworking.org/display/LN/CNTT+RC2+-+Kubernetes) |
 
 <a name="relevant"></a>
-### Relevant Meeting
+### Completed Meeting Series
 
 | Meeting Topic | Meeting Details | Minutes |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------|
-| OPNFV Technical Discussion | Every **Monday at 13:00 UTC** https://zoom.us/j/92285083624?pwd=dTg0WE1aS053eGpHWnc0RlRRai9Cdz09| [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion) |
-| OPNFV Technical Steering Committee | Every **Tuesday at 13:00 UTC** https://zoom.us/j/190726272| [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC) |
-| OPNFV Release Meeting | Every **Tuesday at 14:00 UTC** https://zoom.us/j/92083092073?pwd=NFVUT2cydDNiQitLRlhvYVNwRXFPUT09| [OPNFV Release Link](https://wiki.opnfv.org/display/meetings/Release+Planning) |
+| CNTT Governance Steering Master Meeting | Series on Thursday @ 13:00 UTC is complete - no scheduled meetings in 2021. | [LFN CNTT Wiki Gov](https://wiki.lfnetworking.org/display/LN/Meeting+Minutes)|
+| Combined CNTT Marketing, Metrics, and Adoption (MMA) | Series on Tuesday @ 13:00 UTC is complete - no scheduled meetings in 2021. | [LFN CNTT Wiki Marketing, Metrics, and Adoption](https://wiki.lfnetworking.org/display/LN/Meeting+Agendas+and+Minutes)|
+| CNTT Technical Steering Committee | Series on Wednesday @ 12:00 UTC is complete - no scheduled meetings in 2021. | [LFN CNTT TSC Wiki](https://wiki.lfnetworking.org/display/LN/2020+-+Technical+Master+Meetings)|
+| OPNFV Technical Discussion | Series on Monday @ 13:00 UTC is complete - no scheduled meetings in 2021. | [OPNFV Wiki Link](https://wiki.opnfv.org/display/PROJ/Weekly+Technical+Discussion) |
+| OPNFV Technical Steering Committee | Series on Tuesday @ 13:00 UTC is complete - no scheduled meetings in 2021. | [OPNFV TSC Link](https://wiki.opnfv.org/display/meetings/TSC) |
+| OPNFV Release Meeting | Series on Tuesday @ 14:00 UTC is complete - no scheduled meetings in 2021. | [OPNFV Release Link](https://wiki.opnfv.org/display/meetings/Release+Planning) |

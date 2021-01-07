@@ -4,13 +4,16 @@ Please subscribe to our mailing lists to stay up to date with news, events, meet
 
 [Governance](https://lists.opnfv.org/g/cntt-gov/)
 
-[Technical Steering](https://lists.opnfv.org/g/cntt-tech-steering)
+[Technical Steering](https://lists.anuket.io/g/anuket-tsc)
 
 [Reference Model](https://lists.opnfv.org/g/cntt-tech-refm)
 
-[Reference Architectures (RA-1, RA-2)](https://lists.opnfv.org/g/cntt-tech-refa)
+[Reference Architecture: RA-1](https://lists.anuket.io/g/ra1)
+[Reference Architecture: RA-2](https://lists.anuket.io/g/ra2)
 
-[Reference Implementations (RI-1, RI-2)](https://lists.opnfv.org/g/cntt-ref-imp) 
+
+[Reference Implementations: RI-1 (still old)](https://lists.opnfv.org/g/cntt-ref-imp)
+[Reference Implementations: RI-2)](https://lists.anuket.io/g/ri2) 
 
 [Reference Conformance (RC-1, RC-2)](https://lists.opnfv.org/g/cntt-tech-refc)
 

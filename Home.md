@@ -32,3 +32,4 @@ _**Content:**_
   * [Snezka](Snezka)
   * [Baldy](Baldy)
   * [Baraque](Baraque)
+  * [Elbrus](Elbrus)
